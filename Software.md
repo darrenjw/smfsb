@@ -10,7 +10,7 @@ install.packages("smfsb")
 ```
 This will install the stable version, from CRAN. If you need the latest version, you should install this from source. See the [GitHub repository](https://github.com/darrenjw/r-smfsb/) for details.
 
-On platforms where binary package installs are the default (eg. Windows), the binary package may not install on older versions of R - if installation fails, try updating R to the latest version, or find out about installing packages from source. See the [CRAN listing](http://cran.r-project.org/web/packages/smfsb/) for further information and source code. The package does work on all major operating systems (Linux, Windows, Mac, ...). Please try consulting the available information on CRAN and R-Forge before emailing me about installation problems.
+On platforms where binary package installs are the default (eg. Windows), the binary package may not install on older versions of R - if installation fails, try updating R to the latest version, or find out about installing packages from source. See the [CRAN listing](http://cran.r-project.org/web/packages/smfsb/) for further information and source code. The package does work on all major operating systems (Linux, Windows, Mac, ...). Please try consulting the available information on CRAN before emailing me about installation problems.
 
 Once the `smfsb` package is installed, it can be loaded with
 
